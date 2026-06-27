@@ -25,3 +25,6 @@ How to Run
 
 npm install
 npm start
+
+Live link:
+https://student-grade-tracker-ashy.vercel.app/
